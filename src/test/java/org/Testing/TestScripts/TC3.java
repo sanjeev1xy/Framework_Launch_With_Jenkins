@@ -15,6 +15,8 @@ public class TC3 extends Base
 	{
 		Thread.sleep(5000);
 		
+		test = extent.createTest("TC3 - Gender");
+		
 		Create_New_Account page =new Create_New_Account(driver, pr);
 		page.First_Sure_Name("STHUB","Testers");
 		Date_Of_Birth dob =new Date_Of_Birth(driver,pr);
@@ -29,7 +31,9 @@ public class TC3 extends Base
 	        "Assertion Failed"
 	    };
 	    Assertions.assert1("true","true",msg);
-	    System.out.println(driver.getCapabilities());
+	    System.out.println(driver.getCurrentUrl());
+	    
+	    test.info("Gender selected");
 	    
 	    Thread.sleep(5000);
 	}

@@ -16,6 +16,8 @@ public class TC5 extends Base
     @Test
     public void New1_Password() throws Exception 
     {
+    	test = extent.createTest("TC5 - Password");
+    	
         Create_New_Account page = new Create_New_Account(driver, pr);
         page.First_Sure_Name("STHUB", "Testers");
 
@@ -38,5 +40,7 @@ public class TC5 extends Base
         Assert.assertTrue(actual.contains("8699415693"));
 
         System.out.println("TC5 Passed");
+        
+        test.info("Password entered");
     }
 }

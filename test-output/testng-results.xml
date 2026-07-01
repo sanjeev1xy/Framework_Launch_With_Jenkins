@@ -2,93 +2,135 @@
 <testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-01T12:31:50 IST" name="Suite" finished-at="2026-07-01T12:34:49 IST" duration-ms="178741">
+  <suite started-at="2026-07-01T22:54:11 IST" name="Suite" finished-at="2026-07-01T22:57:15 IST" duration-ms="183432">
     <groups>
     </groups>
-    <test started-at="2026-07-01T12:31:50 IST" name="Test" finished-at="2026-07-01T12:34:49 IST" duration-ms="178741">
+    <test started-at="2026-07-01T22:54:11 IST" name="Test" finished-at="2026-07-01T22:57:15 IST" duration-ms="183432">
       <class name="org.Testing.TestScripts.TC1">
-        <test-method is-config="true" signature="browserinvoke()[pri:0, instance:org.Testing.TestScripts.TC1@710f4dc7]" started-at="2026-07-01T12:31:51 IST" name="browserinvoke" finished-at="2026-07-01T12:31:57 IST" duration-ms="5987" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC1@49ec71f8]" started-at="2026-07-01T22:54:11 IST" name="setup" finished-at="2026-07-01T22:54:17 IST" duration-ms="6147" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserinvoke -->
-        <test-method signature="Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@710f4dc7]" started-at="2026-07-01T12:31:57 IST" name="Test_Case_1" finished-at="2026-07-01T12:32:18 IST" duration-ms="21583" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@49ec71f8]" started-at="2026-07-01T22:54:17 IST" name="Test_Case_1" finished-at="2026-07-01T22:54:39 IST" duration-ms="21801" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Test_Case_1 -->
-        <test-method is-config="true" signature="close()[pri:0, instance:org.Testing.TestScripts.TC1@710f4dc7]" started-at="2026-07-01T12:32:18 IST" name="close" finished-at="2026-07-01T12:32:19 IST" duration-ms="378" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC1@49ec71f8]" started-at="2026-07-01T22:54:39 IST" name="tearDown" finished-at="2026-07-01T22:54:40 IST" duration-ms="1144" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Test_Case_1 status=SUCCESS method=TC1.Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@49ec71f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- close -->
+        </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC1 -->
       <class name="org.Testing.TestScripts.TC2">
-        <test-method is-config="true" signature="browserinvoke()[pri:0, instance:org.Testing.TestScripts.TC2@399c4be1]" started-at="2026-07-01T12:32:19 IST" name="browserinvoke" finished-at="2026-07-01T12:32:21 IST" duration-ms="2357" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC2@689604d9]" started-at="2026-07-01T22:54:40 IST" name="setup" finished-at="2026-07-01T22:54:44 IST" duration-ms="3781" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserinvoke -->
-        <test-method signature="Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@399c4be1]" started-at="2026-07-01T12:32:21 IST" name="Test_Case_2" finished-at="2026-07-01T12:32:44 IST" duration-ms="22755" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@689604d9]" started-at="2026-07-01T22:54:44 IST" name="Test_Case_2" finished-at="2026-07-01T22:55:07 IST" duration-ms="22762" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Test_Case_2 -->
-        <test-method is-config="true" signature="close()[pri:0, instance:org.Testing.TestScripts.TC2@399c4be1]" started-at="2026-07-01T12:32:44 IST" name="close" finished-at="2026-07-01T12:32:44 IST" duration-ms="325" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC2@689604d9]" started-at="2026-07-01T22:55:07 IST" name="tearDown" finished-at="2026-07-01T22:55:07 IST" duration-ms="401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Test_Case_2 status=SUCCESS method=TC2.Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@689604d9] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- close -->
+        </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC2 -->
       <class name="org.Testing.TestScripts.TC5">
-        <test-method is-config="true" signature="browserinvoke()[pri:0, instance:org.Testing.TestScripts.TC5@5b94b04d]" started-at="2026-07-01T12:33:41 IST" name="browserinvoke" finished-at="2026-07-01T12:33:44 IST" duration-ms="3283" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC5@4c371370]" started-at="2026-07-01T22:56:05 IST" name="setup" finished-at="2026-07-01T22:56:08 IST" duration-ms="2620" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserinvoke -->
-        <test-method signature="New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@5b94b04d]" started-at="2026-07-01T12:33:44 IST" name="New1_Password" finished-at="2026-07-01T12:34:12 IST" duration-ms="28094" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@4c371370]" started-at="2026-07-01T22:56:08 IST" name="New1_Password" finished-at="2026-07-01T22:56:36 IST" duration-ms="28267" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- New1_Password -->
-        <test-method is-config="true" signature="close()[pri:0, instance:org.Testing.TestScripts.TC5@5b94b04d]" started-at="2026-07-01T12:34:12 IST" name="close" finished-at="2026-07-01T12:34:13 IST" duration-ms="310" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC5@4c371370]" started-at="2026-07-01T22:56:36 IST" name="tearDown" finished-at="2026-07-01T22:56:37 IST" duration-ms="635" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=New1_Password status=SUCCESS method=TC5.New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@4c371370] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- close -->
+        </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC5 -->
       <class name="org.Testing.TestScripts.TC6">
-        <test-method is-config="true" signature="browserinvoke()[pri:0, instance:org.Testing.TestScripts.TC6@8c3b9d]" started-at="2026-07-01T12:34:13 IST" name="browserinvoke" finished-at="2026-07-01T12:34:16 IST" duration-ms="3028" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC6@145f66e3]" started-at="2026-07-01T22:56:37 IST" name="setup" finished-at="2026-07-01T22:56:40 IST" duration-ms="2967" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserinvoke -->
-        <test-method signature="Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@8c3b9d]" started-at="2026-07-01T12:34:16 IST" name="Button_Submit" finished-at="2026-07-01T12:34:49 IST" duration-ms="33091" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@145f66e3]" started-at="2026-07-01T22:56:40 IST" name="Button_Submit" finished-at="2026-07-01T22:57:14 IST" duration-ms="34285" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Button_Submit -->
-        <test-method is-config="true" signature="close()[pri:0, instance:org.Testing.TestScripts.TC6@8c3b9d]" started-at="2026-07-01T12:34:49 IST" name="close" finished-at="2026-07-01T12:34:49 IST" duration-ms="343" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC6@145f66e3]" started-at="2026-07-01T22:57:14 IST" name="tearDown" finished-at="2026-07-01T22:57:15 IST" duration-ms="410" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Button_Submit status=SUCCESS method=TC6.Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@145f66e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- close -->
+        </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC6 -->
       <class name="org.Testing.TestScripts.TC3">
-        <test-method is-config="true" signature="browserinvoke()[pri:0, instance:org.Testing.TestScripts.TC3@291caca8]" started-at="2026-07-01T12:32:44 IST" name="browserinvoke" finished-at="2026-07-01T12:32:47 IST" duration-ms="2982" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC3@18078bef]" started-at="2026-07-01T22:55:07 IST" name="setup" finished-at="2026-07-01T22:55:10 IST" duration-ms="2745" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserinvoke -->
-        <test-method signature="gender()[pri:0, instance:org.Testing.TestScripts.TC3@291caca8]" started-at="2026-07-01T12:32:47 IST" name="gender" finished-at="2026-07-01T12:33:15 IST" duration-ms="27656" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="gender()[pri:0, instance:org.Testing.TestScripts.TC3@18078bef]" started-at="2026-07-01T22:55:10 IST" name="gender" finished-at="2026-07-01T22:55:38 IST" duration-ms="28090" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- gender -->
-        <test-method is-config="true" signature="close()[pri:0, instance:org.Testing.TestScripts.TC3@291caca8]" started-at="2026-07-01T12:33:15 IST" name="close" finished-at="2026-07-01T12:33:15 IST" duration-ms="408" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC3@18078bef]" started-at="2026-07-01T22:55:38 IST" name="tearDown" finished-at="2026-07-01T22:55:39 IST" duration-ms="582" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=gender status=SUCCESS method=TC3.gender()[pri:0, instance:org.Testing.TestScripts.TC3@18078bef] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- close -->
+        </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC3 -->
       <class name="org.Testing.TestScripts.TC4">
-        <test-method is-config="true" signature="browserinvoke()[pri:0, instance:org.Testing.TestScripts.TC4@385e9564]" started-at="2026-07-01T12:33:15 IST" name="browserinvoke" finished-at="2026-07-01T12:33:18 IST" duration-ms="2738" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC4@799f10e1]" started-at="2026-07-01T22:55:39 IST" name="setup" finished-at="2026-07-01T22:55:42 IST" duration-ms="3277" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserinvoke -->
-        <test-method signature="Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@385e9564]" started-at="2026-07-01T12:33:18 IST" name="Number_Phone" finished-at="2026-07-01T12:33:41 IST" duration-ms="22988" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@799f10e1]" started-at="2026-07-01T22:55:42 IST" name="Number_Phone" finished-at="2026-07-01T22:56:05 IST" duration-ms="23034" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Number_Phone -->
-        <test-method is-config="true" signature="close()[pri:0, instance:org.Testing.TestScripts.TC4@385e9564]" started-at="2026-07-01T12:33:41 IST" name="close" finished-at="2026-07-01T12:33:41 IST" duration-ms="296" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC4@799f10e1]" started-at="2026-07-01T22:56:05 IST" name="tearDown" finished-at="2026-07-01T22:56:05 IST" duration-ms="353" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Number_Phone status=SUCCESS method=TC4.Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@799f10e1] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- close -->
+        </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC4 -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->

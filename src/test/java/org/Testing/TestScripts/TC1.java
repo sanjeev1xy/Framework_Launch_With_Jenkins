@@ -14,6 +14,8 @@ public class TC1 extends Base
 	public void Test_Case_1() throws Exception
 	{
 		Thread.sleep(5000);
+    
+		test = extent.createTest("TC1 - Create Account");
 		
 	    Create_New_Account page =new Create_New_Account(driver, pr);
 	    page.First_Sure_Name("STHUB","Testers");
@@ -28,6 +30,8 @@ public class TC1 extends Base
 	    };
 	    Assertions.assert1("STHUB",expectedResult,msg);
 	    System.out.println(driver.getCurrentUrl());
+	    
+	    test.info("TC1 executed");
 	    
 	    Thread.sleep(5000);
 	}

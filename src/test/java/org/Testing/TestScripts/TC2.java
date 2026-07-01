@@ -14,6 +14,8 @@ public class TC2 extends Base
 	{
 		Thread.sleep(5000);
 		
+		test = extent.createTest("TC2 - DOB");
+	
 	    Create_New_Account page =new Create_New_Account(driver, pr);
 	    page.First_Sure_Name("STHUB","Testers");
 	    Date_Of_Birth dob =new Date_Of_Birth(driver,pr);
@@ -27,6 +29,8 @@ public class TC2 extends Base
 	    };
 	    Assertions.assert1("true","true",msg);
 	    System.out.println(driver.getTitle());
+	    
+	    test.info("DOB selected");
 	    
 	    Thread.sleep(5000);
 	}

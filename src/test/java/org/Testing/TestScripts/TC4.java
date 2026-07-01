@@ -15,6 +15,8 @@ public class TC4 extends Base
     @Test
     public void Number_Phone() throws Exception 
     {
+    	test = extent.createTest("TC4 - Mobile");
+    	
         Create_New_Account page = new Create_New_Account(driver, pr);
         page.First_Sure_Name("STHUB", "Testers");
 
@@ -34,5 +36,7 @@ public class TC4 extends Base
         Assert.assertTrue(actual.contains("8969204470"));
 
         System.out.println("TC4 Passed");
+        
+        test.info("Mobile entered");
     }
 }

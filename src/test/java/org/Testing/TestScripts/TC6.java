@@ -15,6 +15,9 @@ public class TC6 extends Base
     @Test
     public void Button_Submit() throws Exception 
     {
+
+        test = extent.createTest("TC6 - Submit");
+    	
         Create_New_Account page = new Create_New_Account(driver, pr);
         page.First_Sure_Name("STHUB", "Testers");
 
@@ -36,5 +39,7 @@ public class TC6 extends Base
         Assert.assertTrue(driver.getCurrentUrl().contains("facebook"));
 
         System.out.println("TC6 Passed");
+        
+        test.info("Form submitted");
     }
 }

@@ -1,22 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite1]">
-  <test thread-count="5" name="Default XmlTest name 8e59ba91-7e7c-4210-b839-297772709009(failed)">
+  <test thread-count="5" name="Default XmlTest name b167e1de-3959-49dd-95ec-c401e7d18fe8(failed)">
     <classes>
-      <class name="org.Testing.TestScripts.TC4">
-        <methods>
-          <include name="browserinvoke"/>
-          <include name="close"/>
-          <include name="Number_Phone"/>
-        </methods>
-      </class> <!-- org.Testing.TestScripts.TC4 -->
       <class name="org.Testing.TestScripts.TC5">
         <methods>
-          <include name="browserinvoke"/>
-          <include name="close"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
           <include name="New1_Password"/>
         </methods>
       </class> <!-- org.Testing.TestScripts.TC5 -->
     </classes>
-  </test> <!-- Default XmlTest name 8e59ba91-7e7c-4210-b839-297772709009(failed) -->
+  </test> <!-- Default XmlTest name b167e1de-3959-49dd-95ec-c401e7d18fe8(failed) -->
 </suite> <!-- Failed suite [Suite1] -->
