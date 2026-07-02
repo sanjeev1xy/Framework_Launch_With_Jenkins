@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="6" passed="5" failed="1" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-02T10:19:56 IST" name="Suite" finished-at="2026-07-02T10:22:52 IST" duration-ms="175492">
+  <suite started-at="2026-07-02T10:30:27 IST" name="Suite" finished-at="2026-07-02T10:33:42 IST" duration-ms="195309">
     <groups>
     </groups>
-    <test started-at="2026-07-02T10:19:56 IST" name="Facebook Test" finished-at="2026-07-02T10:22:52 IST" duration-ms="175492">
+    <test started-at="2026-07-02T10:30:27 IST" name="Test" finished-at="2026-07-02T10:33:42 IST" duration-ms="195309">
       <class name="org.Testing.TestScripts.TC1">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC1@8f4ea7c]" started-at="2026-07-02T10:19:57 IST" name="setup" finished-at="2026-07-02T10:20:08 IST" duration-ms="11291" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC1@38c6f217]" started-at="2026-07-02T10:30:27 IST" name="setup" finished-at="2026-07-02T10:30:34 IST" duration-ms="7094" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@8f4ea7c]" started-at="2026-07-02T10:20:08 IST" name="Test_Case_1" finished-at="2026-07-02T10:20:30 IST" duration-ms="22118" status="PASS">
+        <test-method signature="Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@38c6f217]" started-at="2026-07-02T10:30:34 IST" name="Test_Case_1" finished-at="2026-07-02T10:30:56 IST" duration-ms="22029" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Test_Case_1 -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC1@8f4ea7c]" started-at="2026-07-02T10:20:30 IST" name="tearDown" finished-at="2026-07-02T10:20:31 IST" duration-ms="1279" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC1@38c6f217]" started-at="2026-07-02T10:30:56 IST" name="tearDown" finished-at="2026-07-02T10:30:57 IST" duration-ms="1053" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=Test_Case_1 status=SUCCESS method=TC1.Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@8f4ea7c] output={null}]]]>
+                <![CDATA[[TestResult name=Test_Case_1 status=SUCCESS method=TC1.Test_Case_1()[pri:0, instance:org.Testing.TestScripts.TC1@38c6f217] output={null}]]]>
               </value>
             </param>
           </params>
@@ -28,19 +28,19 @@
         </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC1 -->
       <class name="org.Testing.TestScripts.TC2">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC2@145f66e3]" started-at="2026-07-02T10:20:31 IST" name="setup" finished-at="2026-07-02T10:20:35 IST" duration-ms="3468" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC2@f6efaab]" started-at="2026-07-02T10:30:57 IST" name="setup" finished-at="2026-07-02T10:31:03 IST" duration-ms="5632" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@145f66e3]" started-at="2026-07-02T10:20:35 IST" name="Test_Case_2" finished-at="2026-07-02T10:20:58 IST" duration-ms="23778" status="PASS">
+        <test-method signature="Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@f6efaab]" started-at="2026-07-02T10:31:03 IST" name="Test_Case_2" finished-at="2026-07-02T10:31:26 IST" duration-ms="23348" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Test_Case_2 -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC2@145f66e3]" started-at="2026-07-02T10:20:58 IST" name="tearDown" finished-at="2026-07-02T10:20:59 IST" duration-ms="542" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC2@f6efaab]" started-at="2026-07-02T10:31:26 IST" name="tearDown" finished-at="2026-07-02T10:31:27 IST" duration-ms="1021" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=Test_Case_2 status=SUCCESS method=TC2.Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@145f66e3] output={null}]]]>
+                <![CDATA[[TestResult name=Test_Case_2 status=SUCCESS method=TC2.Test_Case_2()[pri:0, instance:org.Testing.TestScripts.TC2@f6efaab] output={null}]]]>
               </value>
             </param>
           </params>
@@ -49,19 +49,19 @@
         </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC2 -->
       <class name="org.Testing.TestScripts.TC5">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC5@4562e04d]" started-at="2026-07-02T10:22:01 IST" name="setup" finished-at="2026-07-02T10:22:05 IST" duration-ms="4038" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC5@409bf450]" started-at="2026-07-02T10:32:28 IST" name="setup" finished-at="2026-07-02T10:32:31 IST" duration-ms="3016" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@4562e04d]" started-at="2026-07-02T10:22:05 IST" name="New1_Password" finished-at="2026-07-02T10:22:34 IST" duration-ms="29140" status="PASS">
+        <test-method signature="New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@409bf450]" started-at="2026-07-02T10:32:31 IST" name="New1_Password" finished-at="2026-07-02T10:33:01 IST" duration-ms="29937" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- New1_Password -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC5@4562e04d]" started-at="2026-07-02T10:22:34 IST" name="tearDown" finished-at="2026-07-02T10:22:35 IST" duration-ms="627" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC5@409bf450]" started-at="2026-07-02T10:33:01 IST" name="tearDown" finished-at="2026-07-02T10:33:02 IST" duration-ms="469" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=New1_Password status=SUCCESS method=TC5.New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@4562e04d] output={null}]]]>
+                <![CDATA[[TestResult name=New1_Password status=SUCCESS method=TC5.New1_Password()[pri:0, instance:org.Testing.TestScripts.TC5@409bf450] output={null}]]]>
               </value>
             </param>
           </params>
@@ -70,86 +70,19 @@
         </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC5 -->
       <class name="org.Testing.TestScripts.TC6">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC6@2a65fe7c]" started-at="2026-07-02T10:22:35 IST" name="setup" finished-at="2026-07-02T10:22:38 IST" duration-ms="3307" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC6@38d8f54a]" started-at="2026-07-02T10:33:02 IST" name="setup" finished-at="2026-07-02T10:33:07 IST" duration-ms="5179" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@2a65fe7c]" started-at="2026-07-02T10:22:38 IST" name="Button_Submit" finished-at="2026-07-02T10:22:51 IST" duration-ms="13426" status="FAIL">
-          <exception class="org.openqa.selenium.StaleElementReferenceException">
-            <message>
-              <![CDATA[stale element reference: stale element not found in the current frame
-  (Session info: chrome=149.0.7827.201)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
-Build info: version: '4.38.0', revision: '6b412e825c*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [9c50f219c420e5b15490e0e6c6ebf29f, clickElement {id=f.0CBF6C57AB2076733F01832AE7975D82.d.627411B21FCC145FBABB6D0D75B563A9.e.2432}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\sanje\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54634}, goog:processID: 23908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54634/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (9c50f219c420e5b15490e0e6c6ebf29f)] -> xpath: (//div[contains(@class,'x1lliihq')])[32]]
-Session ID: 9c50f219c420e5b15490e0e6c6ebf29f]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
-  (Session info: chrome=149.0.7827.201)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
-Build info: version: '4.38.0', revision: '6b412e825c*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [9c50f219c420e5b15490e0e6c6ebf29f, clickElement {id=f.0CBF6C57AB2076733F01832AE7975D82.d.627411B21FCC145FBABB6D0D75B563A9.e.2432}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\sanje\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54634}, goog:processID: 23908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54634/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (9c50f219c420e5b15490e0e6c6ebf29f)] -> xpath: (//div[contains(@class,'x1lliihq')])[32]]
-Session ID: 9c50f219c420e5b15490e0e6c6ebf29f
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
-at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-at org.Testing.Pages.Date_Of_Birth.birth_day(Date_Of_Birth.java:41)
-at org.Testing.TestScripts.TC6.Button_Submit(TC6.java:25)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+        <test-method signature="Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@38d8f54a]" started-at="2026-07-02T10:33:07 IST" name="Button_Submit" finished-at="2026-07-02T10:33:42 IST" duration-ms="34482" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Button_Submit -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC6@2a65fe7c]" started-at="2026-07-02T10:22:51 IST" name="tearDown" finished-at="2026-07-02T10:22:52 IST" duration-ms="580" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC6@38d8f54a]" started-at="2026-07-02T10:33:42 IST" name="tearDown" finished-at="2026-07-02T10:33:42 IST" duration-ms="497" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=Button_Submit status=FAILURE method=TC6.Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@2a65fe7c] output={null}]]]>
+                <![CDATA[[TestResult name=Button_Submit status=SUCCESS method=TC6.Button_Submit()[pri:0, instance:org.Testing.TestScripts.TC6@38d8f54a] output={null}]]]>
               </value>
             </param>
           </params>
@@ -158,19 +91,19 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
         </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC6 -->
       <class name="org.Testing.TestScripts.TC3">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC3@3023df74]" started-at="2026-07-02T10:20:59 IST" name="setup" finished-at="2026-07-02T10:21:03 IST" duration-ms="4234" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC3@3c19aaa5]" started-at="2026-07-02T10:31:27 IST" name="setup" finished-at="2026-07-02T10:31:30 IST" duration-ms="3293" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="gender()[pri:0, instance:org.Testing.TestScripts.TC3@3023df74]" started-at="2026-07-02T10:21:03 IST" name="gender" finished-at="2026-07-02T10:21:32 IST" duration-ms="28528" status="PASS">
+        <test-method signature="gender()[pri:0, instance:org.Testing.TestScripts.TC3@3c19aaa5]" started-at="2026-07-02T10:31:30 IST" name="gender" finished-at="2026-07-02T10:31:59 IST" duration-ms="28329" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- gender -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC3@3023df74]" started-at="2026-07-02T10:21:32 IST" name="tearDown" finished-at="2026-07-02T10:21:32 IST" duration-ms="614" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC3@3c19aaa5]" started-at="2026-07-02T10:31:59 IST" name="tearDown" finished-at="2026-07-02T10:31:59 IST" duration-ms="479" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=gender status=SUCCESS method=TC3.gender()[pri:0, instance:org.Testing.TestScripts.TC3@3023df74] output={null}]]]>
+                <![CDATA[[TestResult name=gender status=SUCCESS method=TC3.gender()[pri:0, instance:org.Testing.TestScripts.TC3@3c19aaa5] output={null}]]]>
               </value>
             </param>
           </params>
@@ -179,19 +112,19 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
         </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC3 -->
       <class name="org.Testing.TestScripts.TC4">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC4@313ac989]" started-at="2026-07-02T10:21:32 IST" name="setup" finished-at="2026-07-02T10:21:36 IST" duration-ms="3505" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.Testing.TestScripts.TC4@3349e9bb]" started-at="2026-07-02T10:31:59 IST" name="setup" finished-at="2026-07-02T10:32:04 IST" duration-ms="4810" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@313ac989]" started-at="2026-07-02T10:21:36 IST" name="Number_Phone" finished-at="2026-07-02T10:22:00 IST" duration-ms="24260" status="PASS">
+        <test-method signature="Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@3349e9bb]" started-at="2026-07-02T10:32:04 IST" name="Number_Phone" finished-at="2026-07-02T10:32:28 IST" duration-ms="23916" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Number_Phone -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC4@313ac989]" started-at="2026-07-02T10:22:00 IST" name="tearDown" finished-at="2026-07-02T10:22:01 IST" duration-ms="587" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.Testing.TestScripts.TC4@3349e9bb]" started-at="2026-07-02T10:32:28 IST" name="tearDown" finished-at="2026-07-02T10:32:28 IST" duration-ms="600" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=Number_Phone status=SUCCESS method=TC4.Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@313ac989] output={null}]]]>
+                <![CDATA[[TestResult name=Number_Phone status=SUCCESS method=TC4.Number_Phone()[pri:0, instance:org.Testing.TestScripts.TC4@3349e9bb] output={null}]]]>
               </value>
             </param>
           </params>
@@ -199,6 +132,6 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- org.Testing.TestScripts.TC4 -->
-    </test> <!-- Facebook Test -->
+    </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>
